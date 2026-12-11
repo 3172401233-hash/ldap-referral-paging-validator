@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ldap-referral-paging-validator"
+version = "1.0.0"
+description = "Deterministic validator for generation-bound LDAP paging, SASL fencing and referral safety."
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+packages = ["ldap_paging_validator"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
